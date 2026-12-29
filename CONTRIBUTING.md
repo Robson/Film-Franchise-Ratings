@@ -1,13 +1,11 @@
-# Contributing Franchises
+# Code + Suggestions + Bug Reports
 
-Film franchise recommendations are very welcome. Rules for inclusion:
+For those, please see the [general contribution requirements](https://github.com/Robson/.github/blob/main/CONTRIBUTING.md).
 
-## Requirements
- * Must have at least 3 films.
-   * Some films don't count towards that, such as re-releases, direct-to-video films, etc.
+# Franchise Recommendations
 
-## Notes
+Film franchise recommendations are very welcome.
 
-Some film franchises are part of the Marvel Cinematic Universe, so it's worth checking to see if the franchise is already included within that.
+The franchise can be any language/decade/genre/quality/etc. For a franchise to be included it must have at least three films. Popular franchises are more likely to be included.
 
-Sometimes a franchise can be ambiguous. For example, the set of Harry Potter films and the Magical Beasts films could all be considered as one franchise or two franchises. There's no set rule for this, so it's just split/joined by whatever feels right.
+Worth noting that some film franchises are part of the Marvel Cinematic Universe, so it's worth checking to see if the franchise is already included within that.
